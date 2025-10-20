@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Support Chatbot</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 50px 0;
+    }
+
+    .chat-container {
+      display: inline-block;
+      background-color: white;
+      color: black;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      width: 380px;
+    }
+
+    .chat-container img {
+      width: 80px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .chat-container h2 {
+      margin: 10px 0 20px 0;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="chat-container">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712100.png" alt="Chatbot Icon">
+    <h2>Customer Support Chatbot</h2>
+
+    <!-- Dialogflow Messenger Script -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+    <!-- Dialogflow Messenger Widget -->
+    <df-messenger
+      intent="WELCOME"
+      chat-title="Customer Support"
+      agent-id="bcb5648b-f5b0-4f51-81e7-e9e50b11a018"
+      language-code="en">
+    </df-messenger>
+  </div>
+
+</body>
+</html>
